@@ -1,0 +1,138 @@
+{
+  "brand": "Seven Eight Studios",
+  "contact": {
+    "phone": "+639845755484",
+    "hours": "Mon–Sun, 9:00 AM – 9:00 PM (PH time)"
+  },
+  "top_images": [
+    "https://placehold.co/1200x675/png",
+    "https://placehold.co/1200x675/jpg",
+    "https://placehold.co/1200x675/webp"
+  ],
+  "services": [
+    {
+      "id": "package_1",
+      "title": "Package #1",
+      "subtitle": "₂ Standard Videos, 8s each, <1hr turnaround",
+      "price": "₱299",
+      "image": "https://placehold.co/800x450",
+      "questions": [
+        "Business Name",
+        "Preferred Character or Avatar (gender, age range, style/attire)",
+        "Tone of Voice",
+        "Script Notes (brief idea)",
+        "Additional information"
+      ],
+      "order_form_note": "We will send 2 outputs. Double-check and include all information. Further changes count as a revision or another generation."
+    },
+    {
+      "id": "package_2",
+      "title": "Package #2",
+      "subtitle": "₂ Quality Videos, up to 25s, <1 day, 2 revisions",
+      "price": "₱999",
+      "image": "https://placehold.co/800x450",
+      "questions": [
+        "Business Name",
+        "Landscape or Portrait",
+        "Pick an Avatar (choose from 25 high quality characters) or describe",
+        "Tone of Voice",
+        "Script Notes (problem/solution story if any)",
+        "Source Material upload links (product photos, graphics)"
+      ]
+    },
+    {
+      "id": "package_3",
+      "title": "Package #3",
+      "subtitle": "₂ Premium AI Videos, up to 60s, 2–3 days, unlimited revisions",
+      "price": "₱1,599",
+      "image": "https://placehold.co/800x450",
+      "questions": [
+        "Business Name",
+        "Business Logo (link)",
+        "Premium Character or Personalized Avatar (pick or describe)",
+        "Tone of Voice",
+        "Script Notes (problem/solution story)",
+        "Source Material upload links (product photos, existing videos, graphics)"
+      ]
+    },
+    {
+      "id": "faceless",
+      "title": "Faceless Product Video",
+      "subtitle": "₁ Premium video, 30s, cinematic moves, SFX, no VO, 2–3 days",
+      "price": "₱999",
+      "image": "https://placehold.co/800x450",
+      "questions": [
+        "Business Name",
+        "Business Logo (link)",
+        "Logo file upload link",
+        "Product photo upload link(s) — high-resolution, clear, well-lit; white or green background preferred",
+        "Aesthetic mood",
+        "Setting or environment",
+        "Key product feature to highlight (texture, glow, packaging, size, etc.)",
+        "Desired background music vibe",
+        "Final text overlay CTA"
+      ]
+    },
+    {
+      "id": "ai_photoshoot",
+      "title": "AI Image Photoshoot",
+      "subtitle": "5 premium outputs, high-res, <1 day, 1 revision",
+      "price": "₱599",
+      "image": "https://placehold.co/800x450",
+      "questions": [
+        "Business Name",
+        "Product photo upload link(s) — high-resolution",
+        "Target image dimensions (1:1 Square, 9:16 Story, or 4:5 Portrait)",
+        "Desired vibe or theme",
+        "Specific setting (e.g., minimalist kitchen island, next to a pool, floating in the air)",
+        "Lighting or mood (bright sunlight, dark shadows, soft diffused light)",
+        "Include props? yes/no; if yes, describe 1–2 props (e.g., coffee beans, gold jewelry, leaves)",
+        "Any text or logo placement"
+      ]
+    },
+    {
+      "id": "logo_bundle",
+      "title": "Logo & Logo Animation",
+      "subtitle": "Static or animated; bundle available",
+      "price": "Starts ₱399 (Bundle ₱1,099)",
+      "image": "https://placehold.co/800x450",
+      "questions": [
+        "Brand or Business Name",
+        "Describe or upload existing logo (vector or high-resolution preferred)",
+        "Preferred style and colors",
+        "Need static logo only or with animation",
+        "Animation length (3–5 seconds default)",
+        "Animation effect (select one: Fade-in; Explode and reassemble; Text typing-in; Line drawing; Camera zoom)",
+        "Background color"
+      ]
+    },
+    {
+      "id": "seven_eight_package",
+      "title": "Seven Eight Package",
+      "subtitle": "5-day, up to 12 videos, best quality, full asset mgmt",
+      "price": "₱4,999",
+      "image": "https://placehold.co/800x450",
+      "questions": [],
+      "handoff_only": true
+    }
+  ],
+  "faqs": {
+    "hours": "We operate Monday to Sunday, 9:00 AM – 9:00 PM (Philippine time).",
+    "payment": "Full payment required before project starts. We accept official payment links only.",
+    "turnaround": "Depends on package: from <1 hr to 5 days.",
+    "delivery": "We deliver via Google Drive link; we can also upload to platform as needed."
+  },
+  "policies": {
+    "revisions_how": "We send a draft link. Client compiles ALL changes into ONE LIST. Executing that list counts as one revision round.",
+    "assets_required": "Project timeline starts only after full payment and completed Project Briefing Form with required assets.",
+    "final_acceptance": "Once a video is marked Approved/Final, any further change is a new order with a new fee.",
+    "limitations": "Complex human scenes are hard to make perfectly realistic; we focus on product or abstract visuals. We don’t recreate copyrighted scenes or exact real-person likeness without supplied assets.",
+    "refunds": "Digital service; no refunds after production starts. Quality-fix guarantee applies.",
+    "delivery_note": "Google Drive delivery; source files on request where applicable."
+  },
+  "close": {
+    "reserve_cta": "Reserve/Pay",
+    "payment_link": "",
+    "booking_link": ""
+  }
+}
